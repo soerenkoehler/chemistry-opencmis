@@ -166,7 +166,7 @@
                             <descriptors>
                                 <descriptor>
                                   src/main/assembly/workbench-mac-assembly.xml
-                                </descriptor>  
+                                </descriptor>
                             </descriptors>
                         </configuration>
                     </execution>

@@ -271,7 +271,7 @@ public class TestParserTextSearch extends AbstractParserTest{
     @Test
     public void testWord4() {
         testParserFail("word", "'abc'");
-    }    
+    }
     
     //
     //    <<

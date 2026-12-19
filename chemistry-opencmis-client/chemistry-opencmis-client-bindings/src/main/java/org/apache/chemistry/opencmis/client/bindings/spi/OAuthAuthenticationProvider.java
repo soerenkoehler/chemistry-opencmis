@@ -94,7 +94,7 @@ import org.slf4j.LoggerFactory;
  * parameter.put(SessionParameter.REPOSITORY_ID, "myRepository");
  * 
  * parameter.put(SessionParameter.AUTHENTICATION_PROVIDER_CLASS, "org.apache.chemistry.opencmis.client.bindings.spi.OAuthAuthenticationProvider");
- *  
+ *
  * parameter.put(SessionParameter.OAUTH_TOKEN_ENDPOINT, "https://example.com/auth/oauth/token");
  * parameter.put(SessionParameter.OAUTH_CLIENT_ID, "s6BhdRkqt3");
  * parameter.put(SessionParameter.OAUTH_CLIENT_SECRET, "7Fjfp0ZBr1KtDRbnfVdmIw");

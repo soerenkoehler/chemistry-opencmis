@@ -170,14 +170,14 @@ OF ANY KIND, either express or implied. See the license below for more informati
    for (String repId: sm.getAllRepositoryIds() ) {
        out.println("<td>" + repId + "</td>");
        out.println("<td>" + sm.getObjectStore(repId).getObjectCount() + "</td>");
-   }       
+   }
 %>
 </table>
 <p>&nbsp;</p>
 <table>
 <tr> <th> Java VM </th> <th>Size</th></tr>
 <% 
-   Runtime runtime = Runtime.getRuntime ();   
+   Runtime runtime = Runtime.getRuntime ();
    long mb = 1048576;
    long value;
    value = runtime.totalMemory ();

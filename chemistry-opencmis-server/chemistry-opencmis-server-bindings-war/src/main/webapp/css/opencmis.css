@@ -68,14 +68,14 @@ HR {
   height: 1;
 }
 
-th  {
+th {
     border: 1px solid #ccc;
     padding: 2px 4px 2px 4px;
     background: #f0f0f0;
     text-align: center;
 }
 
-td  {
+td {
     border: 1px solid #ccc;
     padding: 3px 4px 3px 4px;
 }

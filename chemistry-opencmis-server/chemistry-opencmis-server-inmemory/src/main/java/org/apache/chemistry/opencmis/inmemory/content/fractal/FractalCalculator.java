@@ -77,7 +77,7 @@ final class FractalCalculator {
                     noIterations[x][y] = testPointJuliaSet(zR, zI, maxIterations);
                 } else {
                     noIterations[x][y] = testPointMandelbrot(zR, zI, maxIterations);
-                }            
+                }
             }
         }
         return noIterations;

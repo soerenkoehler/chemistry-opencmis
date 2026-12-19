@@ -24,7 +24,7 @@ pushd "$SCRIPT_DIR" > /dev/null
 cd "$SCRIPT_DIR"
 WB_PATH=$(pwd)
 
-popd  > /dev/null
+popd > /dev/null
 
 cat > cmis-workbench.desktop << EOF
 [Desktop Entry]

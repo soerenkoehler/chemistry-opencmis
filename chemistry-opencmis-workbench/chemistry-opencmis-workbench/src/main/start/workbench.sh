@@ -41,7 +41,7 @@ for i in *.jar; do
   WCP="$SCRIPT_DIR/lib/$i:${WCP}"
 done
 
-popd  > /dev/null
+popd > /dev/null
 
 # use variable CUSTOM_JAVA_OPTS to set additional JAVA options
 

@@ -211,7 +211,7 @@ public class ContentStreamDataImpl implements LastModifiedContentStream {
             return null;
         } else if (fStreamLimitOffset <= 0 && fStreamLimitLength < 0) {
                 return new ByteArrayInputStream(fContent);
-        } else {            
+        } else {
             return new ByteArrayInputStream(fContent, (int) (fStreamLimitOffset < 0 ? 0 : fStreamLimitOffset),
                     (int) (fStreamLimitLength < 0 ? fLength : fStreamLimitLength));
         }

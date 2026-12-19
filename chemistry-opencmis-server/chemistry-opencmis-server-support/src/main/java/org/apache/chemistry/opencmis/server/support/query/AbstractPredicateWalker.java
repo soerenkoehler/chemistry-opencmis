@@ -391,7 +391,7 @@ public abstract class AbstractPredicateWalker implements PredicateWalker {
     }
     
     protected Boolean walkScore(Tree node) {
-       return false;        
+       return false;
     }
 
 }
