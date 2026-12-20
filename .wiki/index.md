@@ -12,7 +12,8 @@ Read this catalog first when querying or updating `.wiki/`.
 
 ## Meta
 
-- [SCHEMA.md](./SCHEMA.md) — Wiki operating contract: scope boundary, generica/specifica separation, epistemic rules, and Ingest/Query/Lint workflows.
+- [SCHEMA.md](./SCHEMA.md) — Wiki operating contract: scope boundary, generica/specifica separation, epistemic rules, backlog rules, and Ingest/Query/Lint workflows.
+- [backlog.md](./backlog.md) — Prioritized maintenance and wiki backlog with operational context (`BL-001`–`BL-009`).
 - [log.md](./log.md) — Append-only chronological record of wiki bootstrap, ingestions, queries, and lint passes.
 - [raw/README.md](./raw/README.md) — Rules for storing immutable external/generated raw sources without credentials.
 

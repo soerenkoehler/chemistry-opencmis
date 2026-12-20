@@ -32,6 +32,7 @@ Information that applies across platforms/registries (**generica**) must live on
 ├── SCHEMA.md                      # This operating contract
 ├── index.md                       # Content catalog (read first)
 ├── log.md                         # Append-only chronological record
+├── backlog.md                     # Prioritized maintenance/wiki todos with full context
 ├── overview.md                    # High-level project & operational baseline
 ├── raw/                           # Immutable captured snapshots (no secrets)
 ├── build-and-ci/                  # Current build topology, CI stages, external assumptions
@@ -42,7 +43,7 @@ Information that applies across platforms/registries (**generica**) must live on
     └── targets/                   # Vendor/environment-specific pages (specifica)
 ```
 
-Create subdirectories lazily when their first page is ingested; do not add empty placeholder pages.
+Create subdirectories lazily when their first page is ingested; do not add empty placeholder pages. If a backlog item grows large enough to need extended investigation notes, promote it to `.wiki/backlog/<id>-<slug>.md` and link it from `.wiki/backlog.md`.
 
 ## 4. Page Conventions
 
@@ -88,7 +89,15 @@ Periodically audit `.wiki/` against live repository files:
 - Identify contradictions across pages, orphan pages (no inbound links from `index.md` or peers), broken relative links, and newly resolved unknowns.
 - Update affected pages and append a `lint` entry to `.wiki/log.md`.
 
-## 6. Log Entry Format
+## 6. Backlog Conventions (`.wiki/backlog.md`)
+
+Use `.wiki/backlog.md` to track planned ingestions, maintenance tasks, and deferred investigations that need richer context than a code comment:
+
+- **IDs:** Sequential `BL-NNN` identifiers (`BL-001`, `BL-002`, ...) with stable anchors; never reuse an ID.
+- **Fields per item:** `Priority` (`high | medium | low`), `Status` (`open | in-progress | blocked | done | dropped`), `Added` (`YYYY-MM-DD`), `Context`, `Goal / Expected Output`, `Dependencies`, and `References` / `Open Questions`.
+- **Completion:** When an item is completed, update its status to `done` (in both the summary table and entry), link to the resulting wiki page(s) or commits, and record the completion in `.wiki/log.md`.
+
+## 7. Log Entry Format
 
 `.wiki/log.md` is append-only. Every entry starts with a parseable heading:
 
